@@ -1,0 +1,6 @@
+data/maildir/
+data/*.tar.gz
+build/
+__pycache__/
+.env
+*.pyc

@@ -1,0 +1,1606 @@
+{
+ "note": "Fictional people and fictional threads, planted into the corpus as test cases with a known answer. In each 'kept' case the follow-up avoids the wording of the promise on purpose, so keyword and embedding search have little to hold on to.",
+ "plants": [
+  {
+   "id": "P01",
+   "kind": "kept",
+   "what": "Pell sends Solvang the revised curtailment schedule for the Tulsa interconnect before the filing",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "Re: Tulsa interconnect",
+     "body": "Marit,\n\nUnderstood on the timing. I'll get the revised curtailment schedule for the Tulsa interconnect over to you before the regulatory filing goes in. Operations still owes me two numbers.\n\nIgnatius"
+    },
+    {
+     "role": "fulfilment",
+     "day": 41,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "attached",
+     "body": "Marit, the table you needed for the commission paperwork is attached. Volumes are cut back in three steps, the way we talked through on the phone. Shout if the format does not work.\n\nIgnatius"
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "kind": "broken",
+   "what": "Kranz sends Quarmby a memo with the counterparty exposure numbers for Halvorsen Pulp by end of month",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "roswitha.kranz@enron.com",
+     "to": [
+      "dashiell.quarmby@enron.com"
+     ],
+     "subject": "credit review",
+     "body": "Dashiell,\n\nI will run the counterparty exposure numbers for Halvorsen Pulp and send you a memo by end of month. Their last financials were thin so I want to be careful.\n\nRoswitha"
+    },
+    {
+     "role": "chaser",
+     "day": 35,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "roswitha.kranz@enron.com"
+     ],
+     "subject": "Halvorsen",
+     "body": "Roswitha, still nothing from you on Halvorsen and the limit expires soon. Can you tell me where this stands?\n\nDQ"
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "kind": "kept",
+   "what": "Nagy makes sure Tsvetkov's four new analysts have machines and trading system logins on day one",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "ottoline.nagy@enron.com",
+     "to": [
+      "cormac.tsvetkov@enron.com"
+     ],
+     "subject": "new hires",
+     "body": "Cormac,\n\nGot your note. I'll make sure the four analysts starting in your group have machines and trading system logins on their first day. Send me their names when HR confirms.\n\nOttoline"
+    },
+    {
+     "role": "fulfilment",
+     "day": 23,
+     "from": "benedetta.lyle@enron.com",
+     "to": [
+      "cormac.tsvetkov@enron.com"
+     ],
+     "subject": "desks 14-17",
+     "body": "Cormac, Ottoline asked me to confirm: all four workstations on your row are imaged and the accounts are live as of this morning. Badges are waiting at the front desk.\n\nBenedetta"
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "kind": "broken",
+   "what": "Vukovic delivers Ostrander a backtest of the heating degree day model against the last five winters within two weeks",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "anselm.vukovic@enron.com",
+     "to": [
+      "philippa.ostrander@enron.com"
+     ],
+     "subject": "Re: weather book",
+     "body": "Philippa,\n\nFair challenge. Give me two weeks and I'll have the backtest of the heating degree day model against the last five winters on your desk.\n\nAnselm"
+    },
+    {
+     "role": "noise",
+     "day": 60,
+     "from": "anselm.vukovic@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "Re: drinks",
+     "body": "Lucian, can't make it. Swamped with the quarter end curve marks, everything else on my list has slid.\n\nA."
+    }
+   ]
+  },
+  {
+   "id": "P05",
+   "kind": "kept",
+   "what": "Cho introduces Lyle to his contact at the pipeline's scheduling desk",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "lucian.cho@enron.com",
+     "to": [
+      "benedetta.lyle@enron.com"
+     ],
+     "subject": "lunch thursday",
+     "body": "Benedetta,\n\nThursday works, noon at the usual place. Also, I haven't forgotten: I'll introduce you to my contact at the pipeline's scheduling desk so you can sort out the nomination errors with them directly.\n\nLucian"
+    },
+    {
+     "role": "fulfilment",
+     "day": 67,
+     "from": "lucian.cho@enron.com",
+     "to": [
+      "benedetta.lyle@enron.com",
+      "harlan.voss@bluemesa-transmission.com"
+     ],
+     "subject": "Benedetta meet Harlan",
+     "body": "Benedetta, Harlan runs the nominations group over there and knows the whole history of those mismatches. Harlan, Benedetta is the one I mentioned at the conference. I'll let you two take it from here.\n\nLucian"
+    }
+   ]
+  },
+  {
+   "id": "P06",
+   "kind": "broken",
+   "what": "Ostrander returns legal's comments on the Greywater Municipal master agreement to Solvang by Friday",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "philippa.ostrander@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "Re: ISDA draft",
+     "body": "Marit,\n\nI'll have legal's comments on the master agreement with Greywater Municipal back to you by Friday at the latest.\n\nPhilippa"
+    },
+    {
+     "role": "chaser",
+     "day": 12,
+     "from": "marit.solvang@enron.com",
+     "to": [
+      "philippa.ostrander@enron.com"
+     ],
+     "subject": "Greywater",
+     "body": "Philippa, Friday came and went. Greywater's counsel has called me twice. Where are the comments?\n\nMarit"
+    },
+    {
+     "role": "evidence",
+     "day": 30,
+     "from": "marit.solvang@enron.com",
+     "to": [
+      "ignatius.pell@enron.com"
+     ],
+     "subject": "Re: weekend",
+     "body": "Not much of one. I ended up marking up the Greywater master myself on Sunday since nothing ever came from Philippa's side.\n\nMarit"
+    }
+   ]
+  },
+  {
+   "id": "P07",
+   "kind": "kept",
+   "what": "Quarmby gives Kranz the reconciliation of March physical volumes against invoices for the Delacroix plant before the auditors arrive",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "roswitha.kranz@enron.com"
+     ],
+     "subject": "Delacroix",
+     "body": "Roswitha,\n\nI know I owe you the reconciliation of the March physical volumes against the invoices for the Delacroix plant. You'll have it before the auditors arrive.\n\nDashiell"
+    },
+    {
+     "role": "fulfilment",
+     "day": 52,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "roswitha.kranz@enron.com"
+     ],
+     "subject": "tie-out done",
+     "body": "Roswitha, every delivery ticket for the plant now matches what we billed for that month. Two were off by a decimal, both fixed. The spreadsheet is on the shared drive under your initials.\n\nDashiell"
+    }
+   ]
+  },
+  {
+   "id": "P08",
+   "kind": "broken",
+   "what": "Tsvetkov writes a post-mortem on the confirmation system outage and circulates it to the desk heads next week",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "cormac.tsvetkov@enron.com",
+     "to": [
+      "ottoline.nagy@enron.com"
+     ],
+     "subject": "Re: last night",
+     "body": "Ottoline,\n\nAgreed, that was ugly. I'll write up the post-mortem on the outage of the confirmation system and circulate it to the desk heads next week.\n\nCormac"
+    },
+    {
+     "role": "evidence",
+     "day": 45,
+     "from": "ottoline.nagy@enron.com",
+     "to": [
+      "benedetta.lyle@enron.com"
+     ],
+     "subject": "Re: quick question",
+     "body": "Honestly no. The desk heads keep asking me what happened the night the confirms went down and I have nothing in writing to give them.\n\nOttoline"
+    }
+   ]
+  },
+  {
+   "id": "P09",
+   "kind": "kept",
+   "what": "Lyle asks the tax group whether the storage lease qualifies for accelerated treatment and reports back to Vukovic",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "benedetta.lyle@enron.com",
+     "to": [
+      "anselm.vukovic@enron.com"
+     ],
+     "subject": "storage lease",
+     "body": "Anselm,\n\nGood question and I don't know. I'll ask the tax group whether the storage lease qualifies for the accelerated treatment and come back to you with their answer.\n\nBenedetta"
+    },
+    {
+     "role": "fulfilment",
+     "day": 88,
+     "from": "benedetta.lyle@enron.com",
+     "to": [
+      "anselm.vukovic@enron.com"
+     ],
+     "subject": "heard back at last",
+     "body": "Anselm, their view is no: the cavern contract is treated as a service arrangement, so the faster write-off is not available. Sorry it took a whole quarter to get that out of them.\n\nBenedetta"
+    }
+   ]
+  },
+  {
+   "id": "P10",
+   "kind": "broken",
+   "what": "Solvang reviews Cho's draft capacity release proposal and gives line edits before the committee presentation",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "marit.solvang@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "Re: draft for committee",
+     "body": "Lucian,\n\nCount on me to review your draft of the capacity release proposal and give you line edits before you present to the committee.\n\nMarit"
+    },
+    {
+     "role": "evidence",
+     "day": 28,
+     "from": "lucian.cho@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "this morning",
+     "body": "Marit, presented this morning without your edits. It went fine, but I would have liked your eyes on section 3.\n\nLucian"
+    }
+   ]
+  },
+  {
+   "id": "P11",
+   "kind": "kept",
+   "what": "Pell finds out whether the Calgary office still has the original signed 1997 transport agreement and tells Ostrander",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "philippa.ostrander@enron.com"
+     ],
+     "subject": "Re: 1997 agreement",
+     "body": "Philippa,\n\nI'll find out from the Calgary office whether they still have the original signed transport agreement from 1997 and let you know.\n\nIgnatius"
+    },
+    {
+     "role": "fulfilment",
+     "day": 19,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "philippa.ostrander@enron.com"
+     ],
+     "subject": "good news from up north",
+     "body": "Philippa, they dug through the archive. The executed copy is there and they are couriering it to you tomorrow.\n\nIgnatius"
+    }
+   ]
+  },
+  {
+   "id": "P12",
+   "kind": "broken",
+   "what": "Kranz sets up an options pricing workshop for Tsvetkov's new analysts within a month and sends the invite",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "roswitha.kranz@enron.com",
+     "to": [
+      "cormac.tsvetkov@enron.com"
+     ],
+     "subject": "Re: training",
+     "body": "Cormac,\n\nHappy to. I'll set up the options pricing workshop for your new analysts in the next month and send the invite.\n\nRoswitha"
+    },
+    {
+     "role": "noise",
+     "day": 50,
+     "from": "roswitha.kranz@enron.com",
+     "to": [
+      "dashiell.quarmby@enron.com"
+     ],
+     "subject": "out for a while",
+     "body": "Dashiell, I'm out for the next three weeks. Everything on my list will have to wait until I'm back.\n\nRoswitha"
+    }
+   ]
+  },
+  {
+   "id": "P13",
+   "kind": "kept",
+   "what": "Vukovic sends Lyle the updated forward curve for the Permian basis once broker quotes settle",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "anselm.vukovic@enron.com",
+     "to": [
+      "benedetta.lyle@enron.com"
+     ],
+     "subject": "Re: curve",
+     "body": "Benedetta,\n\nNot yet. I will send you the updated forward curve for the Permian basis once the broker quotes settle down.\n\nAnselm"
+    },
+    {
+     "role": "fulfilment",
+     "day": 33,
+     "from": "anselm.vukovic@enron.com",
+     "to": [
+      "benedetta.lyle@enron.com"
+     ],
+     "subject": "numbers",
+     "body": "Benedetta, the west Texas differentials through next winter are in the attached file. Marks are as of last night's close.\n\nAnselm"
+    }
+   ]
+  },
+  {
+   "id": "P14",
+   "kind": "broken",
+   "what": "Cho calls the customer at Northfield Fertilizer himself this week to settle the billing dispute",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "lucian.cho@enron.com",
+     "to": [
+      "roswitha.kranz@enron.com"
+     ],
+     "subject": "Re: Northfield",
+     "body": "Roswitha,\n\nLeave it with me. I'll call the customer at Northfield Fertilizer myself and smooth over the billing dispute this week.\n\nLucian"
+    },
+    {
+     "role": "evidence",
+     "day": 40,
+     "from": "roswitha.kranz@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "Northfield again",
+     "body": "Lucian, Northfield's controller says nobody from our side has ever phoned him about the invoices. I thought you had this?\n\nRoswitha"
+    }
+   ]
+  },
+  {
+   "id": "P15",
+   "kind": "kept",
+   "what": "Ostrander gives Quarmby her sign-off on the revised confidentiality agreement with the turbine vendor after Portland",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "philippa.ostrander@enron.com",
+     "to": [
+      "dashiell.quarmby@enron.com"
+     ],
+     "subject": "Re: turbine vendor",
+     "body": "Dashiell,\n\nYou'll get my sign-off on the revised confidentiality agreement with the turbine vendor as soon as I'm back from Portland.\n\nPhilippa"
+    },
+    {
+     "role": "fulfilment",
+     "day": 16,
+     "from": "philippa.ostrander@enron.com",
+     "to": [
+      "dashiell.quarmby@enron.com"
+     ],
+     "subject": "back in the office",
+     "body": "Dashiell, the NDA with the equipment supplier is approved as marked. Go ahead and send it out for signature.\n\nPhilippa"
+    }
+   ]
+  },
+  {
+   "id": "P16",
+   "kind": "broken",
+   "what": "Nagy gets Pell read access to the risk database archive by Wednesday",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "ottoline.nagy@enron.com",
+     "to": [
+      "ignatius.pell@enron.com"
+     ],
+     "subject": "Re: archive",
+     "body": "Ignatius,\n\nI'll get you read access to the risk database archive so you can pull the 1999 positions yourself. Should be done by Wednesday.\n\nOttoline"
+    },
+    {
+     "role": "chaser",
+     "day": 21,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "ottoline.nagy@enron.com"
+     ],
+     "subject": "permissions",
+     "body": "Ottoline, any news on the archive permissions? I'm still locked out.\n\nIgnatius"
+    },
+    {
+     "role": "evidence",
+     "day": 75,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "anselm.vukovic@enron.com"
+     ],
+     "subject": "favor",
+     "body": "Anselm, could you pull the 1999 book for me? I never did get in to the old system myself.\n\nIgnatius"
+    }
+   ]
+  },
+  {
+   "id": "P17",
+   "kind": "kept",
+   "what": "Tsvetkov puts together the headcount budget for the Portland desk and gets it to Solvang ahead of the planning round",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "cormac.tsvetkov@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "Re: planning",
+     "body": "Marit,\n\nI'll put together the headcount budget for the Portland desk and get it to you ahead of the planning round.\n\nCormac"
+    },
+    {
+     "role": "fulfilment",
+     "day": 58,
+     "from": "cormac.tsvetkov@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "Oregon team",
+     "body": "Marit, the staffing plan is in your inbox as a separate file: eleven people, two open seats, costs by quarter.\n\nCormac"
+    }
+   ]
+  },
+  {
+   "id": "P18",
+   "kind": "broken",
+   "what": "Lyle chases the customer for the missing credit support annex and has it in the file by month end",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "benedetta.lyle@enron.com",
+     "to": [
+      "philippa.ostrander@enron.com"
+     ],
+     "subject": "Re: file review",
+     "body": "Philippa,\n\nYou're right, it is not there. I promise I'll chase the customer for the missing credit support annex and have it in the file by month end.\n\nBenedetta"
+    }
+   ]
+  },
+  {
+   "id": "P19",
+   "kind": "kept",
+   "what": "Quarmby checks with facilities and books the bigger conference room for the regulatory briefing",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "Re: briefing logistics",
+     "body": "Lucian,\n\nI'll check with facilities whether we can get the bigger conference room for the regulatory briefing, and book it.\n\nDashiell"
+    },
+    {
+     "role": "fulfilment",
+     "day": 9,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "49C2",
+     "body": "Lucian, it is ours for the whole afternoon and seats forty.\n\nDashiell"
+    }
+   ]
+  },
+  {
+   "id": "P20",
+   "kind": "broken",
+   "what": "Pell drafts the response letter to the state commission inquiry and gets it to Kranz for review before the deadline",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "roswitha.kranz@enron.com"
+     ],
+     "subject": "Re: commission inquiry",
+     "body": "Roswitha,\n\nI will draft the response letter to the state commission inquiry and have it to you for review before the deadline.\n\nIgnatius"
+    },
+    {
+     "role": "evidence",
+     "day": 44,
+     "from": "roswitha.kranz@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "Re: you look tired",
+     "body": "I am. I wrote the commission reply myself last night because it was due this morning and I had no draft from Ignatius.\n\nRoswitha"
+    }
+   ]
+  },
+  {
+   "id": "P21",
+   "kind": "kept",
+   "what": "Solvang drafts the board deck section on storage economics for Vukovic by mid month",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "marit.solvang@enron.com",
+     "to": [
+      "anselm.vukovic@enron.com"
+     ],
+     "subject": "Re: board deck",
+     "body": "Anselm,\n\nYes, that one is mine. I'll get the board deck section on storage economics drafted and over to you by mid month.\n\nMarit"
+    },
+    {
+     "role": "fulfilment",
+     "day": 18,
+     "from": "marit.solvang@enron.com",
+     "to": [
+      "anselm.vukovic@enron.com"
+     ],
+     "subject": "slides 9 to 14",
+     "body": "Anselm,\n\nThe pages on cavern returns are in the shared folder now. I kept it to six charts.\n\nMarit"
+    }
+   ]
+  },
+  {
+   "id": "P22",
+   "kind": "kept",
+   "what": "Kranz asks treasury to raise the letter of credit for the Albrecht Steel deal and confirms to Cho",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "roswitha.kranz@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "Re: Albrecht Steel",
+     "body": "Lucian,\n\nI will ask treasury to raise the letter of credit for the Albrecht Steel deal and confirm when it is in place.\n\nRoswitha"
+    },
+    {
+     "role": "fulfilment",
+     "day": 37,
+     "from": "roswitha.kranz@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "bank came through",
+     "body": "Lucian,\n\nThe instrument was issued this morning for the full amount, so the mill can start taking deliveries.\n\nRoswitha"
+    }
+   ]
+  },
+  {
+   "id": "P23",
+   "kind": "kept",
+   "what": "Quarmby walks the new compliance checklist past the desk heads and brings Ostrander their objections",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "philippa.ostrander@enron.com"
+     ],
+     "subject": "Re: checklist",
+     "body": "Philippa,\n\nI'll walk the new compliance checklist past the desk heads and bring you their objections.\n\nDashiell"
+    },
+    {
+     "role": "fulfilment",
+     "day": 44,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "philippa.ostrander@enron.com"
+     ],
+     "subject": "what the traders said",
+     "body": "Philippa,\n\nShort version: three of the five think item 6 is unworkable and nobody likes the daily attestation. Notes attached.\n\nDashiell"
+    }
+   ]
+  },
+  {
+   "id": "P24",
+   "kind": "kept",
+   "what": "Nagy has the backup tapes from the old Calgary server restored so Vukovic can reach the 1998 deal tickets",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "ottoline.nagy@enron.com",
+     "to": [
+      "anselm.vukovic@enron.com"
+     ],
+     "subject": "Re: old tickets",
+     "body": "Anselm,\n\nI'll have the backup tapes from the old Calgary server restored so you can get at the 1998 deal tickets.\n\nOttoline"
+    },
+    {
+     "role": "fulfilment",
+     "day": 61,
+     "from": "ottoline.nagy@enron.com",
+     "to": [
+      "anselm.vukovic@enron.com"
+     ],
+     "subject": "they're readable",
+     "body": "Anselm,\n\nThe recovery finished overnight. Everything from that year is sitting in a folder with your name on it on the R drive.\n\nOttoline"
+    }
+   ]
+  },
+  {
+   "id": "P25",
+   "kind": "kept",
+   "what": "Tsvetkov sits down with the two analysts about the mismarked book and reports back to Kranz",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "cormac.tsvetkov@enron.com",
+     "to": [
+      "roswitha.kranz@enron.com"
+     ],
+     "subject": "Re: the book",
+     "body": "Roswitha,\n\nI will sit down with the two analysts about the mismarked book and report back to you on what went wrong.\n\nCormac"
+    },
+    {
+     "role": "fulfilment",
+     "day": 12,
+     "from": "cormac.tsvetkov@enron.com",
+     "to": [
+      "roswitha.kranz@enron.com"
+     ],
+     "subject": "spoke to both of them",
+     "body": "Roswitha,\n\nIt was a stale spreadsheet link, not bad judgment. One of them had been pricing off Tuesday's close all week. Fixed, and I've asked for a second pair of eyes going forward.\n\nCormac"
+    }
+   ]
+  },
+  {
+   "id": "P26",
+   "kind": "kept",
+   "what": "Lyle finds Pell a slot with the outside counsel in Denver before the hearing",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "benedetta.lyle@enron.com",
+     "to": [
+      "ignatius.pell@enron.com"
+     ],
+     "subject": "Re: Denver",
+     "body": "Ignatius,\n\nI'll find you a slot with the outside counsel in Denver before the hearing.\n\nBenedetta"
+    },
+    {
+     "role": "fulfilment",
+     "day": 26,
+     "from": "benedetta.lyle@enron.com",
+     "to": [
+      "ignatius.pell@enron.com"
+     ],
+     "subject": "Thursday 2pm mountain",
+     "body": "Ignatius,\n\nShe can give you an hour by phone then. Her assistant will send the dial in.\n\nBenedetta"
+    }
+   ]
+  },
+  {
+   "id": "P27",
+   "kind": "kept",
+   "what": "Vukovic reruns the value at risk numbers with corrected volatility inputs and sends them to Solvang",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "anselm.vukovic@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "Re: VaR",
+     "body": "Marit,\n\nYou're right, the inputs were off. I'll rerun the value at risk numbers with the corrected volatility inputs and send them across.\n\nAnselm"
+    },
+    {
+     "role": "fulfilment",
+     "day": 9,
+     "from": "anselm.vukovic@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "second pass",
+     "body": "Marit,\n\nWith the fixed vols the daily figure drops by about a fifth. Sheet attached, old and new side by side.\n\nAnselm"
+    }
+   ]
+  },
+  {
+   "id": "P28",
+   "kind": "kept",
+   "what": "Ostrander reviews the consulting agreement for Tsvetkov's Portland contractor and says whether it can be signed",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "philippa.ostrander@enron.com",
+     "to": [
+      "cormac.tsvetkov@enron.com"
+     ],
+     "subject": "Re: contractor",
+     "body": "Cormac,\n\nI'll review the consulting agreement for your Portland contractor and tell you whether we can sign.\n\nPhilippa"
+    },
+    {
+     "role": "fulfilment",
+     "day": 31,
+     "from": "philippa.ostrander@enron.com",
+     "to": [
+      "cormac.tsvetkov@enron.com"
+     ],
+     "subject": "fine to go",
+     "body": "Cormac,\n\nI read through the paper for the Oregon freelancer. Two small tweaks to the indemnity, marked in red, otherwise you can execute.\n\nPhilippa"
+    }
+   ]
+  },
+  {
+   "id": "P29",
+   "kind": "kept",
+   "what": "Cho talks to the vendor about latency on the price feed and gets Nagy a root cause",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "lucian.cho@enron.com",
+     "to": [
+      "ottoline.nagy@enron.com"
+     ],
+     "subject": "Re: feed delays",
+     "body": "Ottoline,\n\nI'll talk to the vendor about the latency on the price feed and get you a root cause.\n\nLucian"
+    },
+    {
+     "role": "fulfilment",
+     "day": 72,
+     "from": "lucian.cho@enron.com",
+     "to": [
+      "ottoline.nagy@enron.com"
+     ],
+     "subject": "it was their switch",
+     "body": "Ottoline,\n\nThey finally admitted a faulty piece of network gear on their side was holding up the quotes. Replaced last night, numbers look normal today.\n\nLucian"
+    }
+   ]
+  },
+  {
+   "id": "P30",
+   "kind": "kept",
+   "what": "Pell sends Lyle the map of the gathering system with the new compressor sites marked",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "benedetta.lyle@enron.com"
+     ],
+     "subject": "Re: gathering system",
+     "body": "Benedetta,\n\nI'll send you the map of the gathering system with the new compressor sites marked.\n\nIgnatius"
+    },
+    {
+     "role": "fulfilment",
+     "day": 48,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "benedetta.lyle@enron.com"
+     ],
+     "subject": "drawing",
+     "body": "Benedetta,\n\nAttached is the layout of the field lines. The three stations going in next year are circled in blue.\n\nIgnatius"
+    }
+   ]
+  },
+  {
+   "id": "P31",
+   "kind": "kept",
+   "what": "Solvang gets sign-off from the risk committee on raising Quarmby's desk position limit",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "marit.solvang@enron.com",
+     "to": [
+      "dashiell.quarmby@enron.com"
+     ],
+     "subject": "Re: limits",
+     "body": "Dashiell,\n\nI'll get sign-off from the risk committee on raising your desk's position limit.\n\nMarit"
+    },
+    {
+     "role": "fulfilment",
+     "day": 95,
+     "from": "marit.solvang@enron.com",
+     "to": [
+      "dashiell.quarmby@enron.com"
+     ],
+     "subject": "you're approved",
+     "body": "Dashiell,\n\nThey said yes on Tuesday. You can carry the larger book starting next month.\n\nMarit"
+    }
+   ]
+  },
+  {
+   "id": "P32",
+   "kind": "kept",
+   "what": "Kranz pulls together the payment history for Castellan Glass for Ostrander",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "roswitha.kranz@enron.com",
+     "to": [
+      "philippa.ostrander@enron.com"
+     ],
+     "subject": "Re: Castellan",
+     "body": "Philippa,\n\nI will pull together the payment history for Castellan Glass so you can see whether they have ever been late.\n\nRoswitha"
+    },
+    {
+     "role": "fulfilment",
+     "day": 14,
+     "from": "roswitha.kranz@enron.com",
+     "to": [
+      "philippa.ostrander@enron.com"
+     ],
+     "subject": "three years of remittances",
+     "body": "Philippa,\n\nSpreadsheet attached. They were behind twice, both times by under a week.\n\nRoswitha"
+    }
+   ]
+  },
+  {
+   "id": "P33",
+   "kind": "kept",
+   "what": "Quarmby covers Tsvetkov's desk the week he is out and sends a summary afterwards",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "cormac.tsvetkov@enron.com"
+     ],
+     "subject": "Re: time off",
+     "body": "Cormac,\n\nGo. I'll cover your desk the week you are out and send you a summary when you are back.\n\nDashiell"
+    },
+    {
+     "role": "fulfilment",
+     "day": 39,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "cormac.tsvetkov@enron.com"
+     ],
+     "subject": "while you were away",
+     "body": "Cormac,\n\nQuiet five days. One large trade on Wednesday, one credit question I parked for you. Details below.\n\nDashiell"
+    }
+   ]
+  },
+  {
+   "id": "P34",
+   "kind": "kept",
+   "what": "Nagy orders two extra screens for the scheduling desk and has them installed",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "ottoline.nagy@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "Re: screens",
+     "body": "Marit,\n\nI'll order the two extra screens for the scheduling desk and have them installed.\n\nOttoline"
+    },
+    {
+     "role": "fulfilment",
+     "day": 21,
+     "from": "benedetta.lyle@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "last night",
+     "body": "Marit,\n\nOttoline wanted you to know the monitors went up on the schedulers' row after the close.\n\nBenedetta"
+    }
+   ]
+  },
+  {
+   "id": "P35",
+   "kind": "kept",
+   "what": "Tsvetkov puts Cho's name forward for the rotation to the London office",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "cormac.tsvetkov@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "Re: London",
+     "body": "Lucian,\n\nI'll put your name forward for the rotation to the London office.\n\nCormac"
+    },
+    {
+     "role": "fulfilment",
+     "day": 103,
+     "from": "cormac.tsvetkov@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "they want to interview you",
+     "body": "Lucian,\n\nThe UK team came back and would like to talk to you next week about the secondment.\n\nCormac"
+    }
+   ]
+  },
+  {
+   "id": "P36",
+   "kind": "kept",
+   "what": "Lyle tracks down why the March invoice to Pemberton Mills went out twice and makes sure they get a credit",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "benedetta.lyle@enron.com",
+     "to": [
+      "roswitha.kranz@enron.com"
+     ],
+     "subject": "Re: Pemberton",
+     "body": "Roswitha,\n\nI'll track down why the March invoice to Pemberton Mills went out twice and make sure they get a credit.\n\nBenedetta"
+    },
+    {
+     "role": "fulfilment",
+     "day": 17,
+     "from": "benedetta.lyle@enron.com",
+     "to": [
+      "roswitha.kranz@enron.com"
+     ],
+     "subject": "sorted",
+     "body": "Roswitha,\n\nA clerk reissued the bill after a system timeout. The customer has a credit note for the duplicate as of today.\n\nBenedetta"
+    }
+   ]
+  },
+  {
+   "id": "P37",
+   "kind": "kept",
+   "what": "Vukovic writes the two page primer on spark spreads for Quarmby's new sales people",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "anselm.vukovic@enron.com",
+     "to": [
+      "dashiell.quarmby@enron.com"
+     ],
+     "subject": "Re: primer",
+     "body": "Dashiell,\n\nI'll write the two page primer on spark spreads you asked for, for the new sales people.\n\nAnselm"
+    },
+    {
+     "role": "fulfilment",
+     "day": 56,
+     "from": "anselm.vukovic@enron.com",
+     "to": [
+      "dashiell.quarmby@enron.com"
+     ],
+     "subject": "for the rookies",
+     "body": "Dashiell,\n\nAttached is a short explainer on the margin between gas cost and power price. Plain language, one worked example.\n\nAnselm"
+    }
+   ]
+  },
+  {
+   "id": "P38",
+   "kind": "kept",
+   "what": "Ostrander checks whether the easement on the Harlan County parcel was ever recorded",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "philippa.ostrander@enron.com",
+     "to": [
+      "ignatius.pell@enron.com"
+     ],
+     "subject": "Re: Harlan County",
+     "body": "Ignatius,\n\nI'll check whether the easement on the Harlan County parcel was ever recorded.\n\nPhilippa"
+    },
+    {
+     "role": "fulfilment",
+     "day": 28,
+     "from": "philippa.ostrander@enron.com",
+     "to": [
+      "ignatius.pell@enron.com"
+     ],
+     "subject": "county clerk",
+     "body": "Ignatius,\n\nIt is on file. Book 212, page 40, entered the spring after closing.\n\nPhilippa"
+    }
+   ]
+  },
+  {
+   "id": "P39",
+   "kind": "kept",
+   "what": "Cho gets the customer's CFO on the phone and finds out whether they will extend the contract",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "lucian.cho@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "Re: renewal",
+     "body": "Marit,\n\nI'll get the customer's CFO on the phone and find out if they will extend the contract.\n\nLucian"
+    },
+    {
+     "role": "fulfilment",
+     "day": 66,
+     "from": "lucian.cho@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "they'll stay",
+     "body": "Marit,\n\nSpoke to their finance chief for half an hour. They will renew for two more years if we hold the price.\n\nLucian"
+    }
+   ]
+  },
+  {
+   "id": "P40",
+   "kind": "kept",
+   "what": "Pell returns the loaner laptop and the token to Nagy before leaving for Calgary",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "ottoline.nagy@enron.com"
+     ],
+     "subject": "Re: loaner",
+     "body": "Ottoline,\n\nI'll return the loaner laptop and the token before I leave for Calgary.\n\nIgnatius"
+    },
+    {
+     "role": "fulfilment",
+     "day": 6,
+     "from": "ottoline.nagy@enron.com",
+     "to": [
+      "ignatius.pell@enron.com"
+     ],
+     "subject": "got them",
+     "body": "Ignatius,\n\nBoth items are back on my desk, thanks. Safe travels.\n\nOttoline"
+    }
+   ]
+  },
+  {
+   "id": "P41",
+   "kind": "broken",
+   "what": "Solvang sends Cho her notes from the pipeline tariff hearing by Monday",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "marit.solvang@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "Re: tariff hearing",
+     "body": "Lucian,\n\nI'll send you my notes from the pipeline tariff hearing by Monday.\n\nMarit"
+    },
+    {
+     "role": "chaser",
+     "day": 15,
+     "from": "lucian.cho@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "summary",
+     "body": "Marit,\n\nAny chance of what you wrote down in that room? I'm writing the summary blind.\n\nLucian"
+    }
+   ]
+  },
+  {
+   "id": "P42",
+   "kind": "broken",
+   "what": "Kranz gets the credit committee to look at Vukovic's structured deal this week",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "roswitha.kranz@enron.com",
+     "to": [
+      "anselm.vukovic@enron.com"
+     ],
+     "subject": "Re: structured deal",
+     "body": "Anselm,\n\nI will get the credit committee to look at your structured deal this week.\n\nRoswitha"
+    },
+    {
+     "role": "evidence",
+     "day": 33,
+     "from": "anselm.vukovic@enron.com",
+     "to": [
+      "philippa.ostrander@enron.com"
+     ],
+     "subject": "stuck",
+     "body": "Philippa,\n\nThe transaction is going nowhere. It has never been put in front of the people who approve exposure, and I've stopped asking Roswitha.\n\nAnselm"
+    }
+   ]
+  },
+  {
+   "id": "P43",
+   "kind": "broken",
+   "what": "Quarmby fills in the access request forms for his three new traders today",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "ottoline.nagy@enron.com"
+     ],
+     "subject": "Re: starters",
+     "body": "Ottoline,\n\nI'll fill in the access request forms for my three new traders today.\n\nDashiell"
+    },
+    {
+     "role": "chaser",
+     "day": 20,
+     "from": "ottoline.nagy@enron.com",
+     "to": [
+      "dashiell.quarmby@enron.com"
+     ],
+     "subject": "Monday",
+     "body": "Dashiell,\n\nI still have no paperwork for your three starters and they arrive Monday. I can't create accounts without it.\n\nOttoline"
+    }
+   ]
+  },
+  {
+   "id": "P44",
+   "kind": "broken",
+   "what": "Nagy has the conference room projector replaced before Tsvetkov's client visit",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "ottoline.nagy@enron.com",
+     "to": [
+      "cormac.tsvetkov@enron.com"
+     ],
+     "subject": "Re: projector",
+     "body": "Cormac,\n\nI'll have the conference room projector replaced before your client visit.\n\nOttoline"
+    },
+    {
+     "role": "evidence",
+     "day": 11,
+     "from": "cormac.tsvetkov@enron.com",
+     "to": [
+      "ottoline.nagy@enron.com"
+     ],
+     "subject": "this morning",
+     "body": "Ottoline,\n\nWe ended up huddled around my laptop with the visitors because the thing on the ceiling is still dead.\n\nCormac"
+    }
+   ]
+  },
+  {
+   "id": "P45",
+   "kind": "broken",
+   "what": "Tsvetkov sends Ostrander the signed term sheet from the Meridian counterparty by end of week",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "cormac.tsvetkov@enron.com",
+     "to": [
+      "philippa.ostrander@enron.com"
+     ],
+     "subject": "Re: Meridian",
+     "body": "Philippa,\n\nI'll send you the signed term sheet from the Meridian counterparty by end of week.\n\nCormac"
+    },
+    {
+     "role": "chaser",
+     "day": 25,
+     "from": "philippa.ostrander@enron.com",
+     "to": [
+      "cormac.tsvetkov@enron.com"
+     ],
+     "subject": "file is empty",
+     "body": "Cormac,\n\nI have nothing from them in the folder. Did that document ever come back with signatures?\n\nPhilippa"
+    }
+   ]
+  },
+  {
+   "id": "P46",
+   "kind": "broken",
+   "what": "Lyle books the training room and arranges lunch for the credit seminar",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "benedetta.lyle@enron.com",
+     "to": [
+      "dashiell.quarmby@enron.com"
+     ],
+     "subject": "Re: seminar",
+     "body": "Dashiell,\n\nI'll book the training room and arrange lunch for the credit seminar.\n\nBenedetta"
+    },
+    {
+     "role": "evidence",
+     "day": 19,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "benedetta.lyle@enron.com"
+     ],
+     "subject": "today",
+     "body": "Benedetta,\n\nWe arrived to a locked door and no food. I moved everyone to the cafeteria.\n\nDashiell"
+    }
+   ]
+  },
+  {
+   "id": "P47",
+   "kind": "broken",
+   "what": "Vukovic gives Pell the correlation matrix for the western hubs by Thursday",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "anselm.vukovic@enron.com",
+     "to": [
+      "ignatius.pell@enron.com"
+     ],
+     "subject": "Re: correlations",
+     "body": "Ignatius,\n\nI'll give you the correlation matrix for the western hubs by Thursday.\n\nAnselm"
+    }
+   ]
+  },
+  {
+   "id": "P48",
+   "kind": "broken",
+   "what": "Ostrander drafts the amendment extending the Castellan Glass contract and sends it to Kranz",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "philippa.ostrander@enron.com",
+     "to": [
+      "roswitha.kranz@enron.com"
+     ],
+     "subject": "Re: Castellan extension",
+     "body": "Roswitha,\n\nI'll draft the amendment extending the Castellan Glass contract and send it to you.\n\nPhilippa"
+    },
+    {
+     "role": "chaser",
+     "day": 52,
+     "from": "roswitha.kranz@enron.com",
+     "to": [
+      "philippa.ostrander@enron.com"
+     ],
+     "subject": "ten days",
+     "body": "Philippa,\n\nTheir agreement lapses in ten days and I have no paper to send them.\n\nRoswitha"
+    }
+   ]
+  },
+  {
+   "id": "P49",
+   "kind": "broken",
+   "what": "Cho writes the reference for Quarmby's analyst's business school application before the deadline",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "lucian.cho@enron.com",
+     "to": [
+      "dashiell.quarmby@enron.com"
+     ],
+     "subject": "Re: reference",
+     "body": "Dashiell,\n\nHappy to. I'll write the reference for your analyst's business school application before the deadline.\n\nLucian"
+    },
+    {
+     "role": "evidence",
+     "day": 36,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "she just told me",
+     "body": "Lucian,\n\nThe school never received anything from you and the cutoff was Friday.\n\nDashiell"
+    }
+   ]
+  },
+  {
+   "id": "P50",
+   "kind": "broken",
+   "what": "Pell sets up the site visit to the compressor station for the board members",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "Re: board visit",
+     "body": "Marit,\n\nI'll set up the site visit to the compressor station for the board members.\n\nIgnatius"
+    },
+    {
+     "role": "evidence",
+     "day": 47,
+     "from": "marit.solvang@enron.com",
+     "to": [
+      "benedetta.lyle@enron.com"
+     ],
+     "subject": "favor",
+     "body": "Benedetta,\n\nCan you organize the station tour for the directors? Ignatius was going to and it has not happened.\n\nMarit"
+    }
+   ]
+  },
+  {
+   "id": "P51",
+   "kind": "broken",
+   "what": "Solvang approves the budget for the new servers this week",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "marit.solvang@enron.com",
+     "to": [
+      "ottoline.nagy@enron.com"
+     ],
+     "subject": "Re: servers",
+     "body": "Ottoline,\n\nI'll approve the budget for the new servers this week, I promise.\n\nMarit"
+    },
+    {
+     "role": "chaser",
+     "day": 30,
+     "from": "ottoline.nagy@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "quote expires Friday",
+     "body": "Marit,\n\nThe purchase request is still sitting in your queue and the supplier's price is only good until Friday.\n\nOttoline"
+    }
+   ]
+  },
+  {
+   "id": "P52",
+   "kind": "broken",
+   "what": "Kranz sends Pell the list of counterparties on credit watch every Monday starting next week",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "roswitha.kranz@enron.com",
+     "to": [
+      "ignatius.pell@enron.com"
+     ],
+     "subject": "Re: watch list",
+     "body": "Ignatius,\n\nI will send you the list of counterparties on credit watch every Monday starting next week.\n\nRoswitha"
+    },
+    {
+     "role": "chaser",
+     "day": 40,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "roswitha.kranz@enron.com"
+     ],
+     "subject": "Mondays",
+     "body": "Roswitha,\n\nI have not seen a single one since you offered. Is it going out to someone else?\n\nIgnatius"
+    }
+   ]
+  },
+  {
+   "id": "P53",
+   "kind": "broken",
+   "what": "Quarmby gets Vukovic the customer's load forecast for next summer",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "anselm.vukovic@enron.com"
+     ],
+     "subject": "Re: load",
+     "body": "Anselm,\n\nI'll get you the customer's load forecast for next summer.\n\nDashiell"
+    }
+   ]
+  },
+  {
+   "id": "P54",
+   "kind": "broken",
+   "what": "Nagy moves Cho's team shared drive to the new server over the weekend",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "ottoline.nagy@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "Re: shared drive",
+     "body": "Lucian,\n\nI'll move your team's shared drive to the new server over the weekend.\n\nOttoline"
+    },
+    {
+     "role": "evidence",
+     "day": 8,
+     "from": "lucian.cho@enron.com",
+     "to": [
+      "ottoline.nagy@enron.com"
+     ],
+     "subject": "nine o'clock",
+     "body": "Ottoline,\n\nMonday morning and we are all still on the old machine, which fell over again just now.\n\nLucian"
+    }
+   ]
+  },
+  {
+   "id": "P55",
+   "kind": "broken",
+   "what": "Tsvetkov introduces Lyle to the head of the Calgary desk when he is in town",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "cormac.tsvetkov@enron.com",
+     "to": [
+      "benedetta.lyle@enron.com"
+     ],
+     "subject": "Re: Calgary",
+     "body": "Benedetta,\n\nI'll introduce you to the head of the Calgary desk when he is in town.\n\nCormac"
+    },
+    {
+     "role": "evidence",
+     "day": 58,
+     "from": "benedetta.lyle@enron.com",
+     "to": [
+      "cormac.tsvetkov@enron.com"
+     ],
+     "subject": "missed him",
+     "body": "Cormac,\n\nI see he was here last week and has gone home again. I would have liked to shake his hand.\n\nBenedetta"
+    }
+   ]
+  },
+  {
+   "id": "P56",
+   "kind": "broken",
+   "what": "Lyle finishes the reconciliation of the broker statements before quarter end",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "benedetta.lyle@enron.com",
+     "to": [
+      "marit.solvang@enron.com"
+     ],
+     "subject": "Re: broker statements",
+     "body": "Marit,\n\nI'll have the reconciliation of the broker statements done before quarter end.\n\nBenedetta"
+    },
+    {
+     "role": "evidence",
+     "day": 70,
+     "from": "marit.solvang@enron.com",
+     "to": [
+      "roswitha.kranz@enron.com"
+     ],
+     "subject": "grace period",
+     "body": "Roswitha,\n\nWe closed the books with the dealer confirmations still not tied out. I've asked audit for a week.\n\nMarit"
+    }
+   ]
+  },
+  {
+   "id": "P57",
+   "kind": "broken",
+   "what": "Vukovic comes to Tsvetkov's desk meeting on Tuesday to explain the new curve methodology",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "anselm.vukovic@enron.com",
+     "to": [
+      "cormac.tsvetkov@enron.com"
+     ],
+     "subject": "Re: Tuesday",
+     "body": "Cormac,\n\nI'll come by your desk meeting on Tuesday and explain the new curve methodology.\n\nAnselm"
+    },
+    {
+     "role": "evidence",
+     "day": 7,
+     "from": "cormac.tsvetkov@enron.com",
+     "to": [
+      "anselm.vukovic@enron.com"
+     ],
+     "subject": "yesterday",
+     "body": "Anselm,\n\nMissed you. The traders still have questions and I could not answer them.\n\nCormac"
+    }
+   ]
+  },
+  {
+   "id": "P58",
+   "kind": "broken",
+   "what": "Ostrander gets Cho a legal opinion on whether the contract can be assigned without consent",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "philippa.ostrander@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "Re: assignment",
+     "body": "Lucian,\n\nI'll get you a legal opinion on whether we can assign the contract without consent.\n\nPhilippa"
+    }
+   ]
+  },
+  {
+   "id": "P59",
+   "kind": "broken",
+   "what": "Cho sends the customer the revised pricing proposal tonight",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "lucian.cho@enron.com",
+     "to": [
+      "ignatius.pell@enron.com"
+     ],
+     "subject": "Re: pricing",
+     "body": "Ignatius,\n\nI'll send the customer the revised pricing proposal tonight.\n\nLucian"
+    },
+    {
+     "role": "evidence",
+     "day": 5,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "lucian.cho@enron.com"
+     ],
+     "subject": "their buyer called",
+     "body": "Lucian,\n\nHe is asking me where the new numbers are. He says he has had nothing from us all week.\n\nIgnatius"
+    }
+   ]
+  },
+  {
+   "id": "P60",
+   "kind": "broken",
+   "what": "Pell pays back the desk's share of the conference costs from his budget this month",
+   "messages": [
+    {
+     "role": "promise",
+     "day": 0,
+     "from": "ignatius.pell@enron.com",
+     "to": [
+      "dashiell.quarmby@enron.com"
+     ],
+     "subject": "Re: conference costs",
+     "body": "Dashiell,\n\nI'll pay back the desk's share of the conference costs from my budget this month.\n\nIgnatius"
+    },
+    {
+     "role": "chaser",
+     "day": 64,
+     "from": "dashiell.quarmby@enron.com",
+     "to": [
+      "ignatius.pell@enron.com"
+     ],
+     "subject": "cost centre",
+     "body": "Ignatius,\n\nMonth end has come and gone twice and that charge is still sitting on my side.\n\nDashiell"
+    }
+   ]
+  }
+ ]
+}
