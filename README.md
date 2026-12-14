@@ -15,9 +15,14 @@ We tried three ways to do this on the same archive, with 60 planted test cases a
 | | Savant alone | Short windows + search | Short windows find, Savant judges |
 | --- | --- | --- | --- |
 | Planted promises found | 30 of 60 | 45 of 60 | 58 of 60 |
-| Found and judged right | 20 | 9 | 35 |
 | Kept promises recognised as kept | 9 of 14 | 3 of 21 | 23 of 29 |
+| Broken promises recognised, where the archive shows it | 10 of 14 | 6 of 18 | 12 of 23 |
 | Kept promises wrongly called broken | 0 | 0 | 0 |
+| Right from start to finish | 20 of 60 | 15 of 60 | 41 of 60 |
+
+On the 45 planted promises that both the search pipeline and Savant judged, search got 15
+right and the whole archive got 29 right. Same promises, same model: the only difference is
+what it could read.
 
 Three things came out of it.
 
@@ -32,7 +37,9 @@ Three things came out of it.
 3. **So: detect locally, judge globally.** Short windows find the promises. Savant then judges
    each one against the entire archive, sent once as a cached prefix.
 
-The full table, including cost, time and the three-class scoring, is in `RESULTS.md`.
+It is not free. Judging 587 promises took 63 requests and 167 million input tokens, 97% of them
+from cache: $2.45 and about two and a half hours, against $0.93 for the search pipeline. The full
+table is in [RESULTS.md](RESULTS.md).
 
 ## How Savant is used
 
@@ -45,7 +52,7 @@ The full table, including cost, time and the three-class scoring, is in `RESULTS
 | `viewer` | none | One HTML page: the list, and one click to the mail behind each item. |
 
 The archive is append-only and chronological, so the prefix never changes and stays in cache.
-In our runs 99.96% of input tokens were read from cache after the first request: a question over
+After the first request 99.96% of each prompt was read from cache: a question over
 2.66M tokens cost about 3 cents and typically started answering in 10 to 25 seconds, against 27 cents
 and 60 to 85 seconds uncached. The cache lasted about one hour from creation.
 

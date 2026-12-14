@@ -7,6 +7,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 
 from .check import verify
 
@@ -82,6 +83,32 @@ stats(); list();
 </script></body></html>"""
 
 
+_PHONE = re.compile(r"(?<![\w-])(?:\(\d{3}\)\s?|\d{3}[\s.-])\d{3}[\s.-]\d{4}(?![\w-])")
+
+
+def _words(s: str) -> set[str]:
+    return set(re.findall(r"[a-z0-9]{3,}", (s or "").lower()))
+
+
+def dedupe(items: list[dict]) -> list[dict]:
+    """The same promise can arrive twice, once from each detector. Keep the better copy."""
+    kept: list[dict] = []
+    rank = lambda it: (bool(it.get("evidence_msgs")), len(it.get("what") or ""))
+    for it in sorted(items, key=rank, reverse=True):
+        a = _words(it.get("quote")) or _words(it.get("what"))
+        twin = False
+        for k in kept:
+            if k.get("promise_msg") != it.get("promise_msg"):
+                continue
+            b = _words(k.get("quote")) or _words(k.get("what"))
+            if a and b and len(a & b) / min(len(a), len(b)) >= 0.6:
+                twin = True
+                break
+        if not twin:
+            kept.append(it)
+    return kept
+
+
 def main(argv: list[str] | None = None) -> str:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--build", required=True)
@@ -100,6 +127,7 @@ def main(argv: list[str] | None = None) -> str:
         with open(tp, encoding="utf-8") as fh:
             for t in json.load(fh).values():
                 planted.update(x for x in [t["promise"], t["fulfilment"], *t["other"]] if x)
+    items = dedupe(items)
     verify(items, index)
     by_id = {m["id"]: m for m in index}
     out_items, need = [], set()
@@ -118,7 +146,8 @@ def main(argv: list[str] | None = None) -> str:
     order = {"broken": 0, "unclear": 1, "kept": 2}
     out_items.sort(key=lambda i: (order[i["status"]], i["date"]))
     mail = {i: {"date": by_id[i]["date"], "from": by_id[i]["from"], "to": ", ".join(by_id[i]["to"][:6]),
-                "subject": by_id[i]["subject"], "body": by_id[i]["body"]} for i in need if i in by_id}
+                "subject": by_id[i]["subject"], "body": _PHONE.sub("[phone]", by_id[i]["body"])}
+            for i in need if i in by_id}
     data = {"messages": len(index), "first": index[0]["date"][:10], "last": index[-1]["date"][:10],
             "items": out_items, "mail": mail}
     blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
