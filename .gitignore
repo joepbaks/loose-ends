@@ -4,3 +4,5 @@ build/
 __pycache__/
 .env
 *.pyc
+.venv/
+.DS_Store
